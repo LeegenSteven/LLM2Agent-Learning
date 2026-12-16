@@ -7,7 +7,7 @@
 | 主题 | 你可以学到什么 |
 | --- | --- |
 | [01 · Transformer 架构](docs/01-transformer/README.md) | 从神经网络和激活函数起步，理解编码器与解码器、自注意力、QKV、多头注意力和位置编码。 |
-| [02 · AI Agent 基础与实战](docs/02-ai-agent/README.md) | 理解模型、规划、记忆和工具如何协作，学习 ReAct、意图识别、多 Agent 协同和效果评估。 |
+| [02 · AI Agent 基础与实战](docs/02-ai-agent/README.md) | 从 Agent Loop、工具调用和记忆学起，进阶到 MCP、多 Agent 协作、评估和生产部署，附 30 天训练路线。 |
 | [03 · LangChain 实战](docs/03-langchain/README.md) | 编写提示词模板、定义工具并接入模型，搭建支持记忆和流式输出的智能助手。 |
 | [04 · LangGraph 实战](docs/04-langgraph/README.md) | 用 State、Node 和 Edge 编排工作流，练习条件路由、循环、持久化和人工介入。 |
 | [05 · RAG 原理与实践](docs/05-rag/README.md) | 搭建索引、检索和生成链路，进一步学习查询改写、重排及检索与回答质量评估。 |
