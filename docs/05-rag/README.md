@@ -5344,7 +5344,14 @@ final_docs = sorted_docs[:3]
 
 - 有用的信息可能在第7篇，AI看不到
 
-[https://claude\.zhangsan\.shop/chat/context\_window\_limit\.svg](https://claude.zhangsan.shop/chat/context_window_limit.svg)
+```mermaid
+flowchart TD
+    Query["用户提问"] --> Retrieved["检索得到 10 篇候选文档"]
+    Retrieved --> Truncate["直接截断，只放入前 3 篇"]
+    Truncate --> Missing["第 7 篇里的证据未进入上下文"]
+    Retrieved --> Extract["按问题提取候选文档中的相关段落"]
+    Extract --> Context["在 token 预算内组装证据"]
+```
 
 **解决方案：智能压缩**
 
@@ -5391,7 +5398,7 @@ compressed_docs = compression_retriever.get_relevant_documents(query)
 
 ### 📊 评估体系全景图
 
-[https://claude\.zhangsan\.shop/chat/rag\_evaluation\_framework\.svg](https://claude.zhangsan.shop/chat/rag_evaluation_framework.svg)
+![RAG 评估体系与评估流程](图片和附件/image%2011.png)
 
 ### 🎯 评估维度1：检索质量
 
